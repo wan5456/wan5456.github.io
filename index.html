@@ -2,43 +2,155 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wan Muhammad Danish | UTM Student & Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Wan Muhammad Danish, a UTM computing student building ideas through technology.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
+  <!-- NAVBAR -->
+  <header class="nav">
+    <a href="#home" class="logo" aria-label="Back to top"><img src="images/LOGO UTM.png" alt="UTM logo"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+      <a href="#activities">Activities</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
     </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark or light mode">☀</button>
   </header>
 
   <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Wan Muhammad Danish<br><small>Bin Wan Mohd Tarmizi</small></h1>
+        <h2><span id="typed"></span><span class="cursor">|</span></h2>
+        <p class="lead">UTM student who enjoys turning curiosity into working code. I like solving problems, learning new tools and building things that people can actually use.</p>
+        <div class="btns">
+          <a href="#projects" class="btn primary">View My Projects</a>
+          <!-- CHANGE: put your CV PDF in the cv folder with this name -->
+          <a href="cv/Danish-CV.pdf" class="btn ghost" download>Download My CV</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/wan5456" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/in/wan-danish-055395445/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:wanmuhammaddanish@graduate.utm.my" aria-label="Email">Email</a>
+        </div>
+      </div>
+      <div class="avatar">
+        <img id="profileImg" alt="Profile photo of Wan Muhammad Danish"
+          src="images/Code_Generated_Image 2.jpg">
+      </div>
     </section>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <h2 class="title">About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>I'm a student at <strong>Universiti Teknologi Malaysia (UTM)</strong> studying <strong>Bachelor in Computer Science (Data Engineering) With Hons.</strong>. Computing is where my curiosity lives: I like understanding how software works, then making my own.</p>
+          <p>Programming and problem-solving are what I enjoy most, and I treat every bug as a chance to learn something. My goal is to grow into a capable software developer and IT professional who builds useful things.</p>
+        </div>
+        <ul class="facts">
+          <li><b>Strengths</b> Curious, persistent, and a quick learner</li>
+          <li><b>Interests</b> Programming, web development, problem-solving</li>
+          <li><b>Aspiration</b> Data analyst / Data engineer / IT professional </li>
+          <li><b>Based in</b> Malaysia</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
+    <!-- EDUCATION -->
+    <section id="education" class="section reveal">
+      <h2 class="title">Education</h2>
+      <div class="timeline">
+        <div class="t-item"><span class="t-icon">🎓</span><div class="card">
+          <h3>Universiti Teknologi Malaysia (UTM)</h3>
+          <p class="meta">Computer Science (Data Engineering) · Still studying</p>
+          <p>Building a foundation in programming, data structures, and computational thinking for a career in data engineering</p></div></div>
+        <div class="t-item"><span class="t-icon">🎓</span><div class="card">
+          <h3>Universiti Teknologi MARA (UITM), Dengkil</h3>
+          <p class="meta">Foundation in Engineering · 2025-2026</p>
+          <p>Completed a Foundation in Engineering programme with a CGPA of 3.67, demonstrating strong academic performance and a solid grounding in core engineering principles.</p></div></div>
+        <div class="t-item"><span class="t-icon">🏫</span><div class="card">
+          <h3>MRSM Sultan Azlan Shah</h3>
+          <p class="meta">2020-2025</p>
+          <p>Completed Sijil Pelajaran Malaysia (SPM) with 7A and 2B, specialising in Pure Science subjects.</p></div></div>
+      </div>
+    </section>
+
+    <!-- SKILLS (edit the skills array in script.js) -->
+    <section id="skills" class="section reveal">
+      <h2 class="title">Skills &amp; Technical Expertise</h2>
+      <div class="grid" id="skillGrid"></div>
+    </section>
+
+    <!-- ACTIVITIES (edit the activities array in script.js) -->
+    <section id="activities" class="section reveal">
+      <h2 class="title">Activities &amp; Experiences</h2>
+      <div class="grid" id="activityGrid"></div>
+    </section>
+
+    <!-- PROJECTS (edit the projects array in script.js) -->
+    <section id="projects" class="section reveal">
+      <h2 class="title">Projects &amp; Contributions</h2>
+      <!-- Filter disorok sebab baru ada satu projek. Bila dah ada beberapa projek, buang style="display:none" pada baris di bawah -->
+      <div class="filters" id="filters" style="display:none">
+        <button class="chip active" data-filter="all">All Projects</button>
+        <button class="chip" data-filter="web">Web Development</button>
+        <button class="chip" data-filter="programming">Programming</button>
+        <button class="chip" data-filter="university">University Projects</button>
+      </div>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <h2 class="title">Contact Me</h2>
+      <div class="about-grid">
+        <div>
+          <p>Open to internships, collaborations and conversations about tech. Reach out any time.</p>
+          <ul class="facts">
+            <li><b>Email</b> <a href="mailto:wanmuhammaddanish@graduate.utm.my">wanmuhammaddanish@graduate.utm.my</a></li>
+            <li><b>LinkedIn</b> <a href="https://www.linkedin.com/in/wan-danish-055395445/" target="_blank" rel="noopener">https://www.linkedin.com/in/wan-danish-055395445/</a></li>
+            <li><b>GitHub</b> <a href="https://github.com/wan5456" target="_blank" rel="noopener">https://github.com/wan5456</a></li>
+          </ul>
+        </div>
+        <!-- No backend: this opens the visitor's email app via mailto -->
+        <form id="contactForm" class="card form">
+          <label>Name<input name="name" required></label>
+          <label>Email<input name="email" type="email" required></label>
+          <label>Subject<input name="subject" required></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn primary" type="submit">Send Message</button>
+          <small>This opens your email app. A backend service is needed for direct submission.</small>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer><p>© 2026 Your Name</p></footer>
+  <footer>
+    <p>© <span id="year"></span> Wan Muhammad Danish bin Wan Mohd Tarmizi. All rights reserved.</p>
+    <div class="socials">
+      <a href="https://github.com/wan5456" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/wan-danish-055395445/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:wanmuhammaddanish@graduate.utm.my">Email</a>
+    </div>
+  </footer>
+
+  <!-- ACTIVITY POPUP -->
+  <div class="modal" id="activityModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
 </body>
 </html>
