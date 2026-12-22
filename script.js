@@ -37,9 +37,10 @@ const activities = [
     desc: "A case study is a detailed analysis of a real-life situation or organisation, used to understand how problems are identified, solved and what lessons can be learned from them.",
     image: "images/IMG_3752.WEBP",
     video: "",
-    // TODO: tampal pautan di antara tanda petikan. Kalau kosong (""), butang tak akan keluar.
     report: "https://nuralyanabila.github.io/S03-G6/Assignment%202%20ORTECH/S03-G6.pdf",
-    log: "https://github.com/nuralyanabila/S03-G6/blob/main/Assignment%202%20ORTECH/Log%20Activity.md"
+    log: "https://github.com/nuralyanabila/S03-G6/blob/main/Assignment%202%20ORTECH/Log%20Activity.md",
+    // Tambah perenggan di sini nanti. Setiap perenggan ialah satu baris dalam tanda petikan, dipisahkan dengan koma.
+    story: []
   },
 ];
 
